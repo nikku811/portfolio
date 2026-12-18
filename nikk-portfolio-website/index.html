@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Ram - B.Tech CSE (Data Science) student and aspiring Data Analyst." />
+  <meta name="theme-color" content="#0b1020" />
+  <title>Ram | Data Analyst Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo">Ram<span>.</span></a>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#home" class="nav__link active">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#education" class="nav__link">Education</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <a href="assets/resume.pdf" class="btn btn--small btn--outline nav__resume" download>Resume</a>
+        <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="hero_glow hero_glow--one"></div>
+      <div class="hero_glow hero_glow--two"></div>
+
+      <div class="container hero__container">
+        <div class="hero__content">
+          <p class="hero__greeting reveal">👋 Hello, I'm</p>
+          <h1 class="hero__name reveal">Ram</h1>
+          <h2 class="hero__title reveal">
+            <span class="gradient-text">Data Analyst</span>
+            <span class="hero__typing"><span id="typing-text"></span><span class="cursor">|</span></span>
+          </h2>
+          <p class="hero__description reveal">
+            B.Tech CSE (Data Science) student who enjoys turning raw data into
+            clear insights. Currently building my skills to start a career as a Data Analyst.
+          </p>
+
+          <div class="hero__buttons reveal">
+            <a href="#projects" class="btn btn--primary">View Projects</a>
+            <a href="assets/resume.pdf" class="btn btn--outline" download>
+              Download Resume
+            </a>
+          </div>
+
+          <div class="hero__socials reveal">
+            <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            </a>
+            <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.3 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Decorative visual (no real data, just a code-style card) -->
+        <div class="hero__visual reveal" aria-hidden="true">
+          <div class="code-card">
+            <div class="code-card__bar">
+              <span></span><span></span><span></span>
+            </div>
+            <pre class="code-card__body"><code><span class="c-key">import</span> pandas <span class="c-key">as</span> pd
+
+df = pd.<span class="c-fn">read_csv</span>(<span class="c-str">"data.csv"</span>)
+df = df.<span class="c-fn">dropna</span>()
+
+summary = df.<span class="c-fn">describe</span>()
+<span class="c-fn">print</span>(summary)</code></pre>
+            <div class="code-card__chart">
+              <span style="--h:40%"></span>
+              <span style="--h:65%"></span>
+              <span style="--h:50%"></span>
+              <span style="--h:85%"></span>
+              <span style="--h:60%"></span>
+              <span style="--h:95%"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-down" aria-label="Scroll to About section">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__subtitle">Get to know me</p>
+          <h2 class="section__title">About Me</h2>
+        </header>
+
+        <div class="about">
+          <div class="about__image reveal">
+            <!-- Replace the "R" box with your photo: <img src="assets/photo.jpg" alt="Ram" /> -->
+            <div class="about__photo">R</div>
+          </div>
+
+          <div class="about__content reveal">
+            <p>
+              I'm Ram, a B.Tech Computer Science Engineering student specializing in
+              <strong>Data Science</strong>. I'm interested in working with data to find
+              patterns, answer questions and support better decisions.
+            </p>
+            <p>
+              I'm at the beginning of my journey and currently learning Python and MS Excel
+              while strengthening my programming foundation with C++. My goal is to become
+              a <strong>Data Analyst</strong>.
+            </p>
+            <!-- TODO: Add 1-2 lines about your interests or what you're currently learning -->
+
+            <ul class="about__info">
+              <li><span>Name:</span> Ram</li>
+              <li><span>Degree:</span> B.Tech CSE (Data Science)</li>
+              <li><span>Goal:</span> Data Analyst</li>
+              <li><span>Languages:</span> Hindi, English</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__subtitle">What I know</p>
+          <h2 class="section__title">Technical Skills</h2>
+        </header>
+
+        <!-- Edit data-level (0-100) to change each bar -->
+        <div class="skills">
+          <article class="skill reveal">
+            <div class="skill__top">
+              <h3>Python</h3>
+              <span class="skill__label">Basic</span>
+            </div>
+            <div class="skill_bar"><div class="skill_fill" data-level="40"></div></div>
+          </article>
+
+          <article class="skill reveal">
+            <div class="skill__top">
+              <h3>MS Excel</h3>
+              <span class="skill__label">Basic</span>
+            </div>
+            <div class="skill_bar"><div class="skill_fill" data-level="40"></div></div>
+          </article>
+
+          <article class="skill reveal">
+            <div class="skill__top">
+              <h3>C++</h3>
+              <span class="skill__label">Intermediate</span>
+            </div>
+            <div class="skill_bar"><div class="skill_fill" data-level="55"></div></div>
+          </article>
+
+          <article class="skill reveal">
+            <div class="skill__top">
+              <h3>Data Analysis</h3>
+              <span class="skill__label">Learning</span>
+            </div>
+            <div class="skill_bar"><div class="skill_fill" data-level="45"></div></div>
+          </article>
+        </div>
+
+        
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <header class="section__header reveal">
+        <p class="section__subtitle">My work</p>
+        <h2 class="section__title">Projects</h2>
+      </header>
+
+    <div class="projects">
+
+      <!-- Project 1 -->
+      <article class="project reveal" data-folder="01-sales-data-analysis-dashboard" data-demo="">
+        <div class="project__thumb project__thumb--1">
+          <span class="project__flag">Practice project · Synthetic data</span>
+          <span class="project__icon" aria-hidden="true">📊</span>
+        </div>
+        <div class="project__body">
+          <h3 class="project__title">Sales Data Analysis Dashboard</h3>
+          <p class="project__text">
+            Cleans and analyses two years of retail orders to study sales trends,
+            category profitability and the effect of discounts, with an
+            interactive Power BI dashboard.
+          </p>
+          <ul class="project__tags">
+            <li>Python</li><li>Pandas</li><li>Excel</li><li>Power BI</li>
+          </ul>
+          <div class="project__buttons">
+            <a class="btn btn--small btn--outline js-github" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn--small btn--primary js-demo" target="_blank" rel="noopener noreferrer">Live Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project reveal" data-folder="02-amazon-sales-analysis" data-demo="">
+        <div class="project__thumb project__thumb--2">
+          <span class="project__flag">Practice project · Synthetic data</span>
+          <span class="project__icon" aria-hidden="true">🛒</span>
+        </div>
+        <div class="project__body">
+          <h3 class="project__title">Amazon Sales Analysis</h3>
+          <p class="project__text">
+            Explores marketplace-style product data to find top sellers and how
+            price, discount and rating relate, using Python charts.
+          </p>
+          <ul class="project__tags">
+            <li>Python</li><li>Pandas</li><li>Matplotlib</li><li>Seaborn</li>
+          </ul>
+          <div class="project__buttons">
+            <a class="btn btn--small btn--outline js-github" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn--small btn--primary js-demo" target="_blank" rel="noopener noreferrer">Live Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project reveal" data-folder="03-hr-analytics-dashboard" data-demo="">
+        <div class="project__thumb project__thumb--3">
+          <span class="project__flag">Practice project · Synthetic data</span>
+          <span class="project__icon" aria-hidden="true">👥</span>
+        </div>
+        <div class="project__body">
+          <h3 class="project__title">HR Analytics Dashboard</h3>
+          <p class="project__text">
+            Studies headcount, attrition, salary and satisfaction to understand
+            why employees leave, using SQL queries and a Power BI dashboard.
+          </p>
+          <ul class="project__tags">
+            <li>Excel</li><li>SQL</li><li>Power BI</li>
+          </ul>
+          <div class="project__buttons">
+            <a class="btn btn--small btn--outline js-github" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn--small btn--primary js-demo" target="_blank" rel="noopener noreferrer">Live Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 4 -->
+      <article class="project reveal" data-folder="04-ecommerce-customer-analysis" data-demo="">
+        <div class="project__thumb project__thumb--4">
+          <span class="project__flag">Practice project · Synthetic data</span>
+          <span class="project__icon" aria-hidden="true">🛍️</span>
+        </div>
+        <div class="project__body">
+          <h3 class="project__title">E-commerce Customer Analysis</h3>
+          <p class="project__text">
+            Segments customers by recency, frequency and spending (RFM) with SQL
+            and Pandas to identify high-value and at-risk customers.
+          </p>
+          <ul class="project__tags">
+            <li>Python</li><li>SQL</li><li>Pandas</li>
+          </ul>
+          <div class="project__buttons">
+            <a class="btn btn--small btn--outline js-github" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn--small btn--primary js-demo" target="_blank" rel="noopener noreferrer">Live Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 5 -->
+      <article class="project reveal" data-folder="05-student-performance-analysis" data-demo="">
+        <div class="project__thumb project__thumb--5">
+          <span class="project__flag">Practice project · Synthetic data</span>
+          <span class="project__icon" aria-hidden="true">🎓</span>
+        </div>
+        <div class="project__body">
+          <h3 class="project__title">Student Performance Analysis</h3>
+          <p class="project__text">
+            Analyses exam scores against study hours, attendance and background
+            factors to see what influences results.
+          </p>
+          <ul class="project__tags">
+            <li>Python</li><li>Excel</li><li>Matplotlib</li>
+          </ul>
+          <div class="project__buttons">
+            <a class="btn btn--small btn--outline js-github" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn--small btn--primary js-demo" target="_blank" rel="noopener noreferrer">Live Demo</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section class="section section--alt" id="education">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__subtitle">My background</p>
+          <h2 class="section__title">Education</h2>
+        </header>
+
+        <div class="timeline">
+          <article class="timeline__item reveal">
+            <span class="timeline__dot"></span>
+            <div class="timeline__card">
+              <span class="timeline__date">2023 – 2027</span>
+              <h3>B.Tech in Computer Science &amp; Engineering (Data Science)</h3>
+              <p class="timeline__place">GGI / PTU</p>
+              
+            </div>
+          </article>
+
+          <!-- Add more entries (12th, 10th, certifications) by copying the block above -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__subtitle">Let's connect</p>
+          <h2 class="section__title">Contact Me</h2>
+        </header>
+
+        <div class="contact">
+          <div class="contact__info reveal">
+            <h3>Let's talk about opportunities</h3>
+            <p>
+              I'm open to internships, entry-level Data Analyst roles and learning opportunities.
+              Send me a message and I'll get back to you.
+            </p>
+
+            <ul class="contact__list">
+              <li>
+                <span>Email</span>
+                <a href="mailto:nikk23457@gmail.com">nikk23457@gmail.com</a>
+              </li>
+              <li>
+                <span>Phone</span>
+                <a href="tel:+918112795433">+91 8112795433</a>
+              </li>
+              <li>
+                <span>Location</span>
+                Punjab, India
+              </li>
+            </ul>
+
+            <div class="contact__socials">
+              <a href="https://www.linkedin.com/in/ram-narayan-vishvakarma-dataanalyst" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--small">LinkedIn</a>
+              <a href="https://github.com/Ram811279" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--small">GitHub</a>
+            </div>
+          </div>
+
+          <form class="form reveal" id="contact-form" novalidate>
+            <div class="form__group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+              <small class="form__error" id="name-error"></small>
+            </div>
+
+            <div class="form__group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              <small class="form__error" id="email-error"></small>
+            </div>
+
+            <div class="form__group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+              <small class="form__error" id="message-error"></small>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+            <p class="form__status" id="form-status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <p>&copy; <span id="year"></span> Ram. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="back-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

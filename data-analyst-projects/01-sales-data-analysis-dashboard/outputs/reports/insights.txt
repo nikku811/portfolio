@@ -1,0 +1,16 @@
+KEY INSIGHTS
+============================================================
+1. 'Technology' is the biggest category, with 70.3% of total sales.
+2. Profit margin is highest in 'Office Supplies' (38.8%) and lowest in 'Technology' (11.3%).
+3. 'East' is the top region by sales; 'South' is the weakest (1.19x gap).
+4. Sales peak in October and are lowest in February.
+5. Sales in 2024 changed by +34.5% compared with 2023.
+6. Orders with 15%+ discount earn a 5.5% margin, versus 21.5% for orders with no discount. 2.1% of all orders lose money.
+7. The top 3 products (Laptop, Smartphone, Desk) make up 68.5% of sales.
+8. 'UPI' is the most used payment mode.
+
+RECOMMENDATIONS
+============================================================
+- Review discount limits, especially for 'Technology', the lowest-margin category.
+- Plan stock and marketing ahead of October, the strongest month.
+- Study what works in 'East' and test it in 'South'.
